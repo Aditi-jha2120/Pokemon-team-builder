@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #1a1f2e;
+  color: #f4f4f5;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.app h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.app h1::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  background-color: #f7d02c;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.pokemon-card {
+  background-color: #242a3d;
+  border: 1px solid #333a52;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-4px);
+  border-color: #f7d02c;
+}
+
+.pokemon-card img {
+  width: 96px;
+  height: 96px;
+  image-rendering: pixelated;
+}
+
+.pokemon-card p {
+  margin: 0.5rem 0 0;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.search-input {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1.5rem;
+  background-color: #242a3d;
+  border: 1px solid #333a52;
+  border-radius: 8px;
+  color: #f4f4f5;
+  font-size: 0.95rem;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #f7d02c;
+}
+
+.search-input::placeholder {
+  color: #7a8296;
+}
+
+.weakness-panel {
+  margin-bottom: 1rem;
+}
+
+.weakness-label {
+  font-size: 0.85rem;
+  color: #9aa1b4;
+  margin: 0 0 0.5rem;
+}
+
+.weakness-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.weakness-badge {
+  background-color: #333a52;
+  border-radius: 20px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.stat-comparison {
+  margin-top: 1.5rem;
+}
+
+.stat-comparison h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.stat-comparison table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #242a3d;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stat-comparison th,
+.stat-comparison td {
+  padding: 0.6rem 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid #333a52;
+  font-size: 0.85rem;
+}
+
+.stat-comparison th {
+  color: #9aa1b4;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.stat-name-cell {
+  text-transform: capitalize;
+  font-weight: 600;
+  text-align: left !important;
+}
+
+.loading-text {
+  color: #9aa1b4;
+  font-size: 1rem;
+}
+
+.team-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.remove-badge {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  color: #f4f4f5;
+  background-color: #3a1f2e;
+  border: 1px solid #5a2f3e;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.8rem;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-card:hover {
+  border-color: #e05a6e;
+}
+
+.team-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.remove-badge {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  color: #f4f4f5;
+  background-color: #3a1f2e;
+  border: 1px solid #5a2f3e;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.8rem;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-card:hover {
+  border-color: #e05a6e;
+}
+
+.empty-state {
+  color: #7a8296;
+  font-size: 0.9rem;
+  font-style: italic;
+}
